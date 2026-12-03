@@ -320,6 +320,21 @@ h1, h2, h3, h4 {
     box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.58), 0 8px 26px rgba(52, 211, 153, 0.40);
 }
 
+.btn-violet {
+    background: linear-gradient(135deg, #C4B5FD 0%, #A78BFA 50%, #7C3AED 100%);
+    color: #0B0618;
+    font-weight: 700;
+    border: 1px solid rgba(167, 139, 250, 0.48);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.42), 0 4px 18px rgba(139, 92, 246, 0.28);
+}
+
+.btn-violet:hover {
+    filter: brightness(1.08);
+    transform: translateY(-1px);
+    border-color: rgba(196, 181, 253, 0.7);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.58), 0 8px 26px rgba(139, 92, 246, 0.45);
+}
+
 .btn-secondary {
     background: rgba(255, 255, 255, 0.04);
     color: var(--text-main);
@@ -1609,19 +1624,31 @@ nav {
     min-height: 40px;
 }
 
-/* --- Multi-Broker Partner Grid ($0 Upfront) --- */
+/* --- Multi-Broker Partner Grid + Monthly Plan (4 Columns) --- */
 .pricing-broker-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 24px;
-    max-width: 1160px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 1340px;
     margin: 14px auto 0;
     align-items: stretch;
 }
 
 .pricing-broker-card {
-    padding: 38px 28px 28px;
+    padding: 36px 22px 24px;
     transition: var(--transition-smooth);
+}
+
+.pricing-broker-card .plan-header h3 {
+    font-size: 1.42rem;
+}
+
+.pricing-broker-card .price-val {
+    font-size: 2.75rem;
+}
+
+.pricing-broker-card .price-was {
+    font-size: 1.5rem;
 }
 
 .pricing-broker-card:hover {
@@ -1710,6 +1737,29 @@ nav {
     background: rgba(167, 139, 250, 0.12);
     border-color: rgba(167, 139, 250, 0.36);
     color: #C4B5FD;
+}
+
+.pricing-card-v2.featured-monthly {
+    border-color: rgba(167, 139, 250, 0.42);
+    background: linear-gradient(180deg, rgba(139, 92, 246, 0.12) 0%, rgba(16, 22, 34, 0.94) 48%);
+    box-shadow: var(--shadow-elevated);
+}
+
+.pricing-broker-card.featured-monthly:hover {
+    border-color: #A78BFA;
+    box-shadow: 0 24px 52px -12px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(167, 139, 250, 0.34);
+}
+
+.plan-badge-top.broker-violet {
+    background: linear-gradient(135deg, #DDD6FE 0%, #A78BFA 55%, #7C3AED 100%);
+    color: #0B0618;
+}
+
+.broker-violet-pill {
+    background: rgba(139, 92, 246, 0.16);
+    border-color: rgba(167, 139, 250, 0.42);
+    color: #DDD6FE;
+    font-weight: 700;
 }
 
 .broker-us-pill {
@@ -2027,17 +2077,22 @@ nav {
     line-height: 1.4;
 }
 
-@media (max-width: 960px) {
-    .pricing-grid-cloud,
+@media (max-width: 1180px) {
     .pricing-broker-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
     }
     .pricing-card-v2.pricing-broker-card.recommended-broker {
         transform: none;
-        order: -1;
     }
     .pricing-broker-card.recommended-broker:hover {
         transform: translateY(-4px);
+    }
+}
+
+@media (max-width: 960px) {
+    .pricing-grid-cloud {
+        grid-template-columns: 1fr;
     }
     .partner-included-grid {
         grid-template-columns: 1fr;
@@ -2056,6 +2111,15 @@ nav {
     }
     .setup-addon-action {
         width: 100%;
+    }
+}
+
+@media (max-width: 760px) {
+    .pricing-broker-grid {
+        grid-template-columns: 1fr;
+    }
+    .pricing-card-v2.pricing-broker-card.recommended-broker {
+        order: -1;
     }
 }
 

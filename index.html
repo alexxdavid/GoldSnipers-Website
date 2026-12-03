@@ -35,7 +35,7 @@
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
         rel="stylesheet">
 
-    <link rel="stylesheet" href="style.css?v=404.0">
+    <link rel="stylesheet" href="style.css?v=405.0">
 
     <!-- Structured Data -->
     <script type="application/ld+json">
@@ -58,6 +58,15 @@
                         "@type": "Offer",
                         "name": "Free with Official Partner Broker (TradeQuo, IC Markets, or Uniglobe Markets)",
                         "price": "0",
+                        "priceCurrency": "USD",
+                        "priceValidUntil": "2027-12-31",
+                        "availability": "https://schema.org/InStock",
+                        "url": "https://goldsnipersbot.com/#pricing"
+                    },
+                    {
+                        "@type": "Offer",
+                        "name": "Gold Snipers Cloud (Monthly — Use With Any Broker)",
+                        "price": "79",
                         "priceCurrency": "USD",
                         "priceValidUntil": "2027-12-31",
                         "availability": "https://schema.org/InStock",
@@ -89,7 +98,7 @@
                         "name": "Which brokers are supported?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "Gold Snipers Cloud supports MetaTrader 5 (MT5) brokers via direct MetaTrader API Gateway cloud connectivity, with $0 upfront sponsored Cloud access through our official partner brokers: TradeQuo, IC Markets, and Uniglobe Markets."
+                            "text": "Gold Snipers Cloud works with any MetaTrader 5 (MT5) broker on the $79/month Cloud plan, or with $0 upfront software fees through our official partner brokers: TradeQuo, IC Markets, and Uniglobe Markets."
                         }
                     },
                     {
@@ -105,7 +114,7 @@
                         "name": "What is the MetaTrader API requirement?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "The $49/month Cloud plan includes one live MT5 slot with no expiry; broker-sponsored accounts include one demo slot for 7 days. Each connected MT5 account uses an active MetaTrader API connection token to bridge our cloud directly to your broker's server without a desktop terminal or VPS. Additional live slots are $10/month and demo slots $5/month, billed through the cloud platform and separate from your base plan."
+                            "text": "The $79/month Cloud plan (down from $99/month) works with any MT5 broker and includes one live MT5 slot with no expiry plus full Web Terminal access. Broker-sponsored accounts ($0 upfront) include one demo slot for 7 days plus a 7-day Pro Web Terminal trial. Additional live slots are $10/month and demo slots $5/month."
                         }
                     }
                 ]
@@ -678,15 +687,14 @@
         </section>
 
         <!-- Pricing Section -->
-        <!-- Note: The archived $49/mo paid Gold Snipers Cloud plan is kept ready in GoldSnipers/Docs/archived_paid_cloud_plan.html -->
         <section id="pricing" class="section-padding">
             <div class="container">
                 <div class="section-header text-center">
-                    <div class="section-eyebrow">Zero Upfront Software Fee</div>
-                    <h2>Choose Your <span class="gold-text">Official Partner Broker</span></h2>
-                    <p>Open and fund an MT5 account with any of our official partner brokers below to unlock Gold
-                        Snipers Cloud with <strong>$0 upfront software fees</strong>, a <strong>7-day demo
-                            slot</strong>, and a <strong>7-day Pro Web Terminal trial</strong> included.</p>
+                    <div class="section-eyebrow">Flexible Cloud Access</div>
+                    <h2>Choose Your <span class="gold-text">Cloud Access Plan</span></h2>
+                    <p>Unlock Gold Snipers Cloud with <strong>$0 upfront software fees</strong> through an official
+                        partner broker, or subscribe at <strong>$79/month</strong> (down from $99) to use with
+                        <strong>any MT5 broker worldwide</strong> — 1 live slot included.</p>
                 </div>
 
                 <div class="pricing-broker-grid">
@@ -853,15 +861,72 @@
                                     Cloud</a> and click <strong>"Request License Ticket"</strong>.</p>
                         </div>
                     </div>
+
+                    <!-- Plan 4 (Far Right): Monthly Any-Broker Cloud Plan ($79 down from $99) -->
+                    <div class="pricing-card-v2 pricing-broker-card featured-monthly">
+                        <div class="plan-badge-top broker-violet">Any MT5 Broker</div>
+                        <div class="plan-header">
+                            <h3>Monthly Cloud</h3>
+                            <p class="plan-tagline">Use With Any MT5 Broker</p>
+                        </div>
+                        <div class="price-container price-discounted">
+                            <div class="price-numbers-wrap">
+                                <span class="price-was" aria-label="Original price $99">$99</span>
+                                <span class="price-val">$79</span>
+                            </div>
+                            <span class="price-cycle">/ month</span>
+                            <span class="price-promo-badge">⚡ Save $20/mo</span>
+                        </div>
+                        <div class="pricing-pill-row">
+                            <div class="broker-freedom-pill broker-violet-pill">
+                                <span>1 Live Slot Included · No Expiry</span>
+                            </div>
+                            <div class="broker-freedom-pill broker-cyan-pill">
+                                <span>Use With Any Broker / Prop Firm</span>
+                            </div>
+                            <div class="broker-freedom-pill broker-trial-pill"
+                                title="Includes Web Terminal order entry, TP/SL, break-even, trailing and OCO pairs">
+                                <span>Web Terminal Included</span>
+                            </div>
+                        </div>
+                        <p class="pricing-explainer">
+                            Connect <strong>any MT5 broker or prop firm worldwide</strong> with zero broker restrictions.
+                            Includes <strong>1 live MT5 slot</strong> with no expiry so you can start trading
+                            immediately.
+                        </p>
+
+                        <ul class="pricing-feature-list">
+                            <li><span class="check-mark">✓</span> <span><strong>Use With Any Broker:</strong> any MT5
+                                    broker or prop firm</span></li>
+                            <li><span class="check-mark">✓</span> <span><strong>1 Live Slot Included:</strong> active live
+                                    MT5 slot (no expiry)</span></li>
+                            <li><span class="check-mark">✓</span> <span><strong>Web Terminal Included:</strong> 1-click
+                                    browser trading &amp; OCO</span></li>
+                            <li><span class="check-mark">✓</span> <span><strong>Full Cloud Suite:</strong> 24/7 copier,
+                                    grid ladders &amp; AI Journal</span></li>
+                            <li><span class="check-mark">✓</span> <span><strong>Cancel Anytime:</strong> 1-click cancel in
+                                    billing portal</span></li>
+                        </ul>
+
+                        <div class="pricing-card-footer">
+                            <a id="btn-cloud-monthly" href="https://buy.stripe.com/3cIcN532905i6Dy6mNa3u0G"
+                                class="btn btn-violet btn-block" target="_blank" rel="noopener noreferrer">
+                                <span>Subscribe ($79/mo)</span>
+                                <span class="btn-arrow">&rarr;</span>
+                            </a>
+                            <p class="plan-sub-note">Includes 1 live slot; add extra live ($10/mo) or demo ($5/mo) slots
+                                anytime. Instant license key via email.</p>
+                        </div>
+                    </div>
                 </div>
 
                 <!-- Shared Included Cloud Features Panel -->
                 <div class="partner-included-panel">
                     <div class="partner-included-header">
                         <div>
-                            <h3>Included in Every Partner Cloud Plan</h3>
-                            <p>Every broker-sponsored license unlocks the complete Gold Snipers Cloud suite with $0
-                                upfront software fees.</p>
+                            <h3>Included in Every Cloud Plan</h3>
+                            <p>Both partner-sponsored ($0 upfront) and monthly ($79/mo any-broker) licenses unlock the
+                                complete Gold Snipers Cloud suite.</p>
                         </div>
                         <a href="https://cloud.goldsnipersbot.com" class="btn btn-secondary btn-sm" target="_blank"
                             rel="noopener noreferrer">
@@ -947,17 +1012,17 @@
                 <div class="gateway-notice-box">
                     <div class="notice-header">
                         <span>ℹ️</span>
-                        <strong>Included 7-Day Trials &amp; MetaTrader API Cloud Connectivity</strong>
+                        <strong>Included Slots &amp; MetaTrader API Cloud Connectivity</strong>
                     </div>
                     <p>
-                        Every broker-sponsored Gold Snipers Cloud license includes <strong
-                            style="color: var(--text-main);">one demo slot for 7 days</strong> plus a <strong
-                            style="color: var(--text-main);">free 7-day Pro Web Terminal trial</strong> (1-click browser
-                        trading, TP/SL, break-even, and trailing). Each connected MT5 account bridges our cloud directly
-                        to your broker's server through the <strong style="color: var(--text-main);">MetaTrader API
-                            Gateway</strong>, with no desktop terminal or VPS required. After your trial, live account
-                        slots are $10/month, demo slots are $5/month, and optional Pro Web Terminal access is $10/month
-                        — all managed with one-click cancel inside Billing &amp; Top-Up in the cloud dashboard.
+                        The <strong style="color: var(--text-main);">$79/month Cloud plan</strong> (down from $99/month)
+                        works with <strong style="color: var(--text-main);">any MT5 broker worldwide</strong> and
+                        includes <strong style="color: var(--text-main);">1 live MT5 slot with no expiry</strong> plus
+                        full Web Terminal access. Broker-sponsored accounts ($0 upfront) include <strong
+                            style="color: var(--text-main);">1 demo slot for 7 days</strong> plus a <strong
+                            style="color: var(--text-main);">free 7-day Pro Web Terminal trial</strong>. Additional live
+                        account slots are $10/month and demo slots are $5/month — all managed with one-click cancel
+                        inside Billing &amp; Top-Up in the cloud dashboard.
                     </p>
                 </div>
             </div>
