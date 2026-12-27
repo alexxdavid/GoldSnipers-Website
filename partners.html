@@ -135,9 +135,7 @@
 
     <script>
         (function () {
-            var SUPABASE_URL = "https://hxlqbctnkqqtueuyqyyv.supabase.co";
-            var ANON = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imh4bHFiY3Rua3FxdHVldXlxeXl2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODE3MTQ0MzUsImV4cCI6MjA5NzI5MDQzNX0.by036-Cb_1hS1Q-lcIHwbdKRIziuMfJDjVOHs6nUic8";
-            var ENDPOINT = SUPABASE_URL + "/functions/v1/partner-access";
+            var ENDPOINT = "https://cloud.goldsnipersbot.com/api/public/partner-access";
 
             var form = document.getElementById("gateForm");
             var input = document.getElementById("gatePassword");
@@ -164,9 +162,7 @@
                 fetch(ENDPOINT, {
                     method: "POST",
                     headers: {
-                        "Content-Type": "application/json",
-                        "apikey": ANON,
-                        "Authorization": "Bearer " + ANON
+                        "Content-Type": "application/json"
                     },
                     body: JSON.stringify({ password: password })
                 })

@@ -129,7 +129,7 @@
             keyEl.style.letterSpacing = '0';
 
             try {
-                const response = await fetch('https://hxlqbctnkqqtueuyqyyv.supabase.co/functions/v1/retrieve-license', {
+                const response = await fetch('https://cloud.goldsnipersbot.com/api/public/license/retrieve', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify({ session_id: sessionId })
